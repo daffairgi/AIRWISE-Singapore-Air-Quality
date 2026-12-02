@@ -1,0 +1,2 @@
+Capacity,Strategy,Capture Rate (%),Average Selected PM2.5,Ideal Average PM2.5,Gap from Ideal,Rotation Capture Rate,Rotation Average PM2.5,Capture Improvement (pp),PM2.5 Gain vs Rotation
+2,Weighted Ensemble-Based,64.6522567583661,15.498749553411933,16.802965344765987,1.3042157913540535,40.11521972132905,12.94801714898178,24.537037037037045,2.5507324044301534

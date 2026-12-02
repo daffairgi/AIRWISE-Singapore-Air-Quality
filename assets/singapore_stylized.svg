@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <defs>
+    <linearGradient id="land" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#5ed9cd"/><stop offset="1" stop-color="#7cbbf8"/>
+    </linearGradient>
+  </defs>
+  <!-- Siluet dekoratif yang distilisasi; tidak untuk pembacaan posisi geografis. -->
+  <path d="M72 231 L86 209 L109 207 L122 183 L144 185 L159 166 L174 170 L192 144 L216 154 L232 137 L249 149 L271 127 L287 142 L307 123 L329 136 L344 116 L364 122 L382 141 L404 127 L419 147 L438 144 L456 167 L474 148 L499 165 L511 184 L532 180 L546 198 L565 186 L585 198 L599 187 L626 196 L640 178 L660 198 L683 184 L708 192 L728 214 L750 213 L766 235 L781 233 L793 260 L810 265 L801 285 L781 290 L767 317 L741 314 L722 328 L688 330 L666 350 L633 344 L615 355 L591 348 L573 359 L542 352 L521 370 L492 367 L469 378 L452 367 L428 383 L400 370 L373 380 L348 360 L327 367 L308 351 L284 364 L262 347 L235 351 L213 332 L192 338 L176 324 L151 328 L130 310 L116 317 L100 299 L91 281 L70 270 L68 251 Z" fill="url(#land)" fill-opacity="0.52" stroke="#38b9b2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 370 L159 358 L184 369 L193 393 L171 404 L144 398 Z M233 405 L245 388 L264 396 L272 416 L252 425 Z M336 408 L355 393 L378 407 L364 429 Z M500 420 L516 408 L535 416 L524 432 Z M736 159 L757 151 L772 161 L781 182 L762 189 L745 178 Z" fill="url(#land)" fill-opacity="0.38"/>
+  <path d="M162 235 C286 208 366 223 476 255 S679 278 752 263" stroke="#ffffff" stroke-opacity=".16" stroke-width="3" fill="none" stroke-dasharray="8 9"/>
+</svg>
