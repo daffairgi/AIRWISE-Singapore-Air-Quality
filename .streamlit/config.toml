@@ -1,0 +1,15 @@
+# Konfigurasi tema dashboard AIRWISE
+
+[theme]
+base = "dark"
+font = "sans serif"
+primaryColor = "#74A5E7"
+backgroundColor = "#0E1D2B"
+secondaryBackgroundColor = "#193042"
+textColor = "#EEF7FB"
+
+[theme.sidebar]
+primaryColor = "#74A5E7"
+backgroundColor = "#172D40"
+secondaryBackgroundColor = "#102537"
+textColor = "#EEF7FB"
