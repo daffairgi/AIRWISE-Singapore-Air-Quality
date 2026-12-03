@@ -65,15 +65,12 @@ Built using Python, Streamlit, and Plotly.
 
 ## How to Run the Notebook
 
-1. Open `notebook/2802440866_analysis.ipynb` using Google Colab.
-2. Connect Google Drive when prompted.
-3. Prepare the raw dataset files in the Google Drive directories referenced by the notebook:
-   - `HistoricalPM2.52023.csv`
-   - `HistoricalPM2.52024.csv`
-4. Run the data processing and analytics cells in sequence.
-5. Review the saved results, figures, and recommendations.
+1. Open `notebook/2802440866_analysis(github).ipynb` in Google Colab.
+2. Select **Runtime → Restart session and run all**.
+3. The notebook automatically loads datasets from this public GitHub repository.
+4. Review the Descriptive, Predictive, and Prescriptive Analytics results.
 
-**Note:** The original notebook uses Google Drive for data storage. Its file paths must match the user's Drive structure to rerun the analysis. Certain dashboard development cells also require manual file uploads. The deployed Streamlit dashboard runs independently using CSV files stored in this repository.
+**Note:** The GitHub-based notebook is recommended for evaluation. The Google Drive-based notebook is included as development documentation.
 
 ## AI Usage Disclosure
 
